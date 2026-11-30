@@ -3,7 +3,7 @@
 
 Desarrollador con doble titulación superior en **Desarrollo de Aplicaciones Web (DAW)** y **Desarrollo de Aplicaciones Multiplataforma (DAM)**, respaldado por más de cinco años de experiencia previa en administración de sistemas, redes e infraestructura IT.
 
-Actualmente realizo mis prácticas FCT en el departamento de Integraciones de **TravelgateX** (ParcBit, Palma), trabajando en el mantenimiento y evolución de integraciones en **.NET (C#)**, análisis de trazas XML/JSON y monitorización en **Grafana**. Previamente trabajé como Programador y Técnico IT desarrollando módulos, lógica de negocio e informes ERP/CRM con **WinDev (WLanguage)** y **SQL**.
+Actualmente realizo mis prácticas FCT en el departamento de Integraciones de **TravelgateX** (ParcBit, Palma), trabajando en el mantenimiento y evolución de integraciones B2B en **.NET (C#)**, análisis de trazas XML/JSON y monitorización en **Grafana**. Previamente trabajé como Programador y Técnico IT desarrollando módulos, lógica de negocio e informes ERP/CRM con **WinDev (WLanguage)** y **SQL**.
 
 ---
 
@@ -29,6 +29,7 @@ Actualmente realizo mis prácticas FCT en el departamento de Integraciones de **
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![Elementor](https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white)
 
 **Sistemas, DevOps y Herramientas**  
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
@@ -38,6 +39,7 @@ Actualmente realizo mis prácticas FCT en el departamento de Integraciones de **
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white)
 
 ---
 
